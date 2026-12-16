@@ -24,7 +24,7 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 |---|---|---|---|
 | **[SağlıkTakip](https://github.com/alaaddin61/SaglikTakip-Showcase)** | Yaşlı bir aile büyüğüm için yaptığım kalp ve tansiyon takibi: sesle ölçüm kaydı, yapay zekâ asistanı, ilaç hatırlatıcı, akıllı saat verileri | React Native · Expo · Node.js · Claude | |
 | **[Sondaj Firması Sitesi](https://github.com/alaaddin61/SondajSitesi-Showcase)** | Bir sondaj ve pompa firması için yönetim panelli site: ürün, stok, galeri, yorum onayı, çerezsiz istatistik | JavaScript · Cloudflare Pages · D1 · R2 | |
-| **[Batak](https://github.com/alaaddin61/batak)** | 3 bilgisayara karşı oynanan klasik kâğıt oyunu: üç mod, üç zorluk, ipucu ve kaldığın yerden devam | HTML · CSS · JavaScript | [▶ Oyna](https://alaaddin61.github.io/batak/) |
+| **[Batak](https://github.com/alaaddin61/batak)** | 3 bilgisayara karşı oynanan klasik kâğıt oyunu: üç mod, üç zorluk, ipucu ve kaldığın yerden devam · 🚧 geliştiriliyor | HTML · CSS · JavaScript | [▶ Oyna](https://alaaddin61.github.io/batak/) |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Öğrenciler için maskotlu, internetsiz de çalışan ders çalışma asistanı · [Osman Nuri Yaşar](https://github.com/osmnnuri) ile birlikte | Flutter · PWA · Supabase | [▶ Canlı](https://dersasistanim.vercel.app) |
 
 > Batak'ın kaynak kodu açık. SağlıkTakip ve sondaj sitesinin kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.

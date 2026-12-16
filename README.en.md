@@ -24,7 +24,7 @@ business itself, and a card game that opens and plays in the browser.
 |---|---|---|---|
 | **[SağlıkTakip](https://github.com/alaaddin61/SaglikTakip-Showcase)** | Heart and blood pressure tracking built for an older relative: voice logging, AI assistant, medication reminders, smartwatch data | React Native · Expo · Node.js · Claude | |
 | **[Drilling Company Site](https://github.com/alaaddin61/SondajSitesi-Showcase)** | Site with an admin panel for a drilling and pump company: products, stock, gallery, review approval, cookie-free stats | JavaScript · Cloudflare Pages · D1 · R2 | |
-| **[Batak](https://github.com/alaaddin61/batak)** | Classic Turkish trick-taking card game against 3 bots: three modes, three difficulty levels, hints and resume | HTML · CSS · JavaScript | [▶ Play](https://alaaddin61.github.io/batak/) |
+| **[Batak](https://github.com/alaaddin61/batak)** | Classic Turkish trick-taking card game against 3 bots: three modes, three difficulty levels, hints and resume · 🚧 in progress | HTML · CSS · JavaScript | [▶ Play](https://alaaddin61.github.io/batak/) |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Study assistant with a mascot that also works offline · built with [Osman Nuri Yaşar](https://github.com/osmnnuri) | Flutter · PWA · Supabase | [▶ Live](https://dersasistanim.vercel.app) |
 
 > Batak is open source. The code of SağlıkTakip and the drilling company site is private; their showcase repos describe them in detail (in Turkish).
