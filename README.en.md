@@ -28,7 +28,18 @@ business itself, and a card game that opens and plays in the browser.
 | **[Study Planner](https://github.com/alaaddin61/CalismaPlani-Showcase)** | Desktop app that splits goals into tasks and tracks study time, built on our own data structures · team of 4, I worked on the UI | Java · JavaFX · Maven | |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Study assistant with a mascot that also works offline · built with [Osman Nuri Yaşar](https://github.com/osmnnuri) | Flutter · PWA · Supabase | [▶ Live](https://dersasistanim.vercel.app) |
 
-> Batak is open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
+<details>
+<summary><b>📚 Learning projects</b></summary>
+
+<br>
+
+| Project | Focus |
+|---|---|
+| [Calculator](https://github.com/alaaddin61/hesap-makinesi) | Python: functions, error handling, an 18-operation terminal menu and tests |
+
+</details>
+
+> Batak and Calculator are open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
 
 ## 🛠️ Technologies
 

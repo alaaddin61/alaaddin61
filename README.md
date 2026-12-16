@@ -28,7 +28,18 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 | **[Çalışma Planı](https://github.com/alaaddin61/CalismaPlani-Showcase)** | Hedefleri görevlere bölüp çalışma süresini takip eden masaüstü uygulaması; veri yapılarını kendimiz yazdık · 4 kişilik ekip, arayüz tarafındaydım | Java · JavaFX · Maven | |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Öğrenciler için maskotlu, internetsiz de çalışan ders çalışma asistanı · [Osman Nuri Yaşar](https://github.com/osmnnuri) ile birlikte | Flutter · PWA · Supabase | [▶ Canlı](https://dersasistanim.vercel.app) |
 
-> Batak'ın kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
+<details>
+<summary><b>📚 Öğrenme projeleri</b></summary>
+
+<br>
+
+| Proje | Odak |
+|---|---|
+| [Hesap Makinesi](https://github.com/alaaddin61/hesap-makinesi) | Python: fonksiyonlar, hata yakalama, 18 işlemli terminal menüsü ve testler |
+
+</details>
+
+> Batak ve Hesap Makinesi'nin kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
 
 ## 🛠️ Teknolojiler
 
