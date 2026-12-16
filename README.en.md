@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alaaddin-aksoy-78087032a/"><img src="https://img.shields.io/badge/LinkedIn-Alaaddin%20Aksoy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:alaaddinaksoy61@hotmail.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-D14836?style=flat" alt="Email"></a>
   <a href="https://alaaddin61.github.io/batak/"><img src="https://img.shields.io/badge/Batak-play%20now-0F5132?style=flat" alt="Batak"></a>
 </p>
 
@@ -80,6 +81,6 @@ business itself, and a card game that opens and plays in the browser.
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/alaaddin-aksoy-78087032a/) · [GitHub](https://github.com/alaaddin61)
+[LinkedIn](https://www.linkedin.com/in/alaaddin-aksoy-78087032a/) · [GitHub](https://github.com/alaaddin61) · alaaddinaksoy61@hotmail.com
 
 Feel free to reach out about projects, collaboration or internships.
