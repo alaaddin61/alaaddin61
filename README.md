@@ -37,10 +37,11 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 | Proje | Odak |
 |---|---|
 | [Hesap Makinesi](https://github.com/alaaddin61/hesap-makinesi) | Python: fonksiyonlar, hata yakalama, 18 işlemli terminal menüsü ve testler |
+| [Sayı Tahmin Oyunu](https://github.com/alaaddin61/sayi-tahmin-oyunu) | Python: rastgele sayı, döngüler, giriş kontrolü ve testler |
 
 </details>
 
-> Batak ve Hesap Makinesi'nin kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
+> Batak'ın ve öğrenme projelerinin kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
 
 ## 🛠️ Teknolojiler
 

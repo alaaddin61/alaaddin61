@@ -37,10 +37,11 @@ business itself, and a card game that opens and plays in the browser.
 | Project | Focus |
 |---|---|
 | [Calculator](https://github.com/alaaddin61/hesap-makinesi) | Python: functions, error handling, an 18-operation terminal menu and tests |
+| [Number Guessing Game](https://github.com/alaaddin61/sayi-tahmin-oyunu) | Python: random numbers, loops, input validation and tests |
 
 </details>
 
-> Batak and Calculator are open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
+> Batak and the learning projects are open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
 
 ## 🛠️ Technologies
 
