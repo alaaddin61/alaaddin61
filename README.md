@@ -38,6 +38,9 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 |---|---|
 | [Hesap Makinesi](https://github.com/alaaddin61/hesap-makinesi) | Python: fonksiyonlar, hata yakalama, 18 işlemli terminal menüsü ve testler |
 | [Sayı Tahmin Oyunu](https://github.com/alaaddin61/sayi-tahmin-oyunu) | Python: rastgele sayı, döngüler, giriş kontrolü ve testler |
+| [Market Stok Yönetimi](https://github.com/alaaddin61/market-stok) | Python: sınıflar ve kalıtım, giriş kontrolü, dosyaya kayıt ve testler |
+| [Topaç Arenası](https://github.com/alaaddin61/topac-arenasi) | Java: soyut sınıf, kalıtım ve çok biçimlilik ile dövüş oyunu |
+| [ATM Simülasyonu](https://github.com/alaaddin61/atm-simulasyonu) | Java: kapsülleme, giriş hakkı, günlük çekim limiti ve testler |
 
 </details>
 

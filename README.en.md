@@ -38,6 +38,9 @@ business itself, and a card game that opens and plays in the browser.
 |---|---|
 | [Calculator](https://github.com/alaaddin61/hesap-makinesi) | Python: functions, error handling, an 18-operation terminal menu and tests |
 | [Number Guessing Game](https://github.com/alaaddin61/sayi-tahmin-oyunu) | Python: random numbers, loops, input validation and tests |
+| [Market Stock Manager](https://github.com/alaaddin61/market-stok) | Python: classes and inheritance, input validation, saving to a file and tests |
+| [Spinning Top Arena](https://github.com/alaaddin61/topac-arenasi) | Java: a battle game with abstract classes, inheritance and polymorphism |
+| [ATM Simulation](https://github.com/alaaddin61/atm-simulasyonu) | Java: encapsulation, login attempts, daily withdrawal limit and tests |
 
 </details>
 
