@@ -10,14 +10,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alaaddin-aksoy-78087032a/"><img src="https://img.shields.io/badge/LinkedIn-Alaaddin%20Aksoy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:alaaddinaksoy61@hotmail.com"><img src="https://img.shields.io/badge/Email-write%20to%20me-D14836?style=flat" alt="Email"></a>
-  <a href="https://alaaddin61.github.io/batak/"><img src="https://img.shields.io/badge/Batak-play%20now-0F5132?style=flat" alt="Batak"></a>
+  <a href="https://alaaddin61.github.io/kiraathane/"><img src="https://img.shields.io/badge/K%C4%B1raathane-play%20now-0F5132?style=flat" alt="Kıraathane"></a>
 </p>
 
 ---
 
 I build apps that solve a real need: an assistant that lets an older relative
 track their blood pressure by talking, a site whose products are managed by the
-business itself, and a card game that opens and plays in the browser.
+business itself, and card games that open and play in the browser.
 
 ## 🚀 Featured projects
 
@@ -25,7 +25,7 @@ business itself, and a card game that opens and plays in the browser.
 |---|---|---|---|
 | **[SağlıkTakip](https://github.com/alaaddin61/SaglikTakip-Showcase)** | Heart and blood pressure tracking built for an older relative: voice logging, AI assistant, medication reminders, smartwatch data | React Native · Expo · Node.js · Claude | |
 | **[Drilling Company Site](https://github.com/alaaddin61/SondajSitesi-Showcase)** | Site with an admin panel for a drilling and pump company: products, stock, gallery, review approval, cookie-free stats | JavaScript · Cloudflare Pages · D1 · R2 | |
-| **[Batak](https://github.com/alaaddin61/batak)** | Classic Turkish trick-taking card game against 3 bots: three modes, three difficulty levels, hints and resume · 🚧 in progress | HTML · CSS · JavaScript | [▶ Play](https://alaaddin61.github.io/batak/) |
+| **[Kıraathane](https://github.com/alaaddin61/kiraathane)** | Turkish card games against bots: Batak in four modes and Pişti. The bots talk, everyone gets the same cards in the daily hand, and you level up as you play · 🚧 new games being added | HTML · CSS · JavaScript · PWA | [▶ Play](https://alaaddin61.github.io/kiraathane/) |
 | **[Study Planner](https://github.com/alaaddin61/CalismaPlani-Showcase)** | Desktop app that splits goals into tasks and tracks study time, built on our own data structures · team of 4, I worked on the UI | Java · JavaFX · Maven | |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Study assistant with a mascot that also works offline · built with [Osman Nuri Yaşar](https://github.com/osmnnuri) | Flutter · PWA · Supabase | [▶ Live](https://dersasistanim.vercel.app) |
 
@@ -44,7 +44,7 @@ business itself, and a card game that opens and plays in the browser.
 
 </details>
 
-> Batak and the learning projects are open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
+> Kıraathane and the learning projects are open source. The code of SağlıkTakip, the drilling company site and Study Planner is private; their showcase repos describe them in detail (in Turkish).
 
 ## 🛠️ Technologies
 

@@ -10,14 +10,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alaaddin-aksoy-78087032a/"><img src="https://img.shields.io/badge/LinkedIn-Alaaddin%20Aksoy-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:alaaddinaksoy61@hotmail.com"><img src="https://img.shields.io/badge/E--posta-bana%20yaz-D14836?style=flat" alt="E-posta"></a>
-  <a href="https://alaaddin61.github.io/batak/"><img src="https://img.shields.io/badge/Batak-hemen%20oyna-0F5132?style=flat" alt="Batak"></a>
+  <a href="https://alaaddin61.github.io/kiraathane/"><img src="https://img.shields.io/badge/K%C4%B1raathane-hemen%20oyna-0F5132?style=flat" alt="Kıraathane"></a>
 </p>
 
 ---
 
 Gerçek bir ihtiyacı çözen uygulamalar yapıyorum: bir aile büyüğümün tansiyonunu
 konuşarak takip edebildiği bir asistan, bir firmanın ürünlerini kendisinin
-yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
+yönettiği bir site ve tarayıcıda açılıp hemen oynanan kart oyunları.
 
 ## 🚀 Öne çıkan projeler
 
@@ -25,7 +25,7 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 |---|---|---|---|
 | **[SağlıkTakip](https://github.com/alaaddin61/SaglikTakip-Showcase)** | Yaşlı bir aile büyüğüm için yaptığım kalp ve tansiyon takibi: sesle ölçüm kaydı, yapay zekâ asistanı, ilaç hatırlatıcı, akıllı saat verileri | React Native · Expo · Node.js · Claude | |
 | **[Sondaj Firması Sitesi](https://github.com/alaaddin61/SondajSitesi-Showcase)** | Bir sondaj ve pompa firması için yönetim panelli site: ürün, stok, galeri, yorum onayı, çerezsiz istatistik | JavaScript · Cloudflare Pages · D1 · R2 | |
-| **[Batak](https://github.com/alaaddin61/batak)** | 3 bilgisayara karşı oynanan klasik kâğıt oyunu: üç mod, üç zorluk, ipucu ve kaldığın yerden devam · 🚧 geliştiriliyor | HTML · CSS · JavaScript | [▶ Oyna](https://alaaddin61.github.io/batak/) |
+| **[Kıraathane](https://github.com/alaaddin61/kiraathane)** | Bilgisayara karşı Türk kart oyunları: dört modlu Batak ve Pişti. Botlar sesli konuşuyor, her gün herkese aynı kartların geldiği bir Günün Eli var, oynadıkça seviye atlanıyor · 🚧 yeni oyunlar ekleniyor | HTML · CSS · JavaScript · PWA | [▶ Oyna](https://alaaddin61.github.io/kiraathane/) |
 | **[Çalışma Planı](https://github.com/alaaddin61/CalismaPlani-Showcase)** | Hedefleri görevlere bölüp çalışma süresini takip eden masaüstü uygulaması; veri yapılarını kendimiz yazdık · 4 kişilik ekip, arayüz tarafındaydım | Java · JavaFX · Maven | |
 | **[DersAsistanım](https://github.com/osmnnuri/dersasistanim-showcase)** | Öğrenciler için maskotlu, internetsiz de çalışan ders çalışma asistanı · [Osman Nuri Yaşar](https://github.com/osmnnuri) ile birlikte | Flutter · PWA · Supabase | [▶ Canlı](https://dersasistanim.vercel.app) |
 
@@ -44,7 +44,7 @@ yönettiği bir site ve tarayıcıda açılıp hemen oynanan bir kart oyunu.
 
 </details>
 
-> Batak'ın ve öğrenme projelerinin kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
+> Kıraathane'nin ve öğrenme projelerinin kaynak kodu açık. SağlıkTakip, sondaj sitesi ve Çalışma Planı'nın kodu özel tutuluyor; vitrin depolarında ayrıntılı anlatım var.
 
 ## 🛠️ Teknolojiler
 
